@@ -1,24 +1,42 @@
-# Compiled class file
-*.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+{
+  "script_name": "Welcome Orion Team",
+  "language": "en-IN",
+  "greeting": {
+    "text": "Namaste and a very warm welcome to the Orion Team!",
+    "voice_tone": "friendly"
+  },
+  "body": [
+    {
+      "text": "It is a pleasure to have you here with us today.",
+      "pause_ms": 800
+    },
+    {
+      "text": "We truly appreciate your time and support in visiting our site.",
+      "pause_ms": 800
+    },
+    {
+      "text": "Today, we are excited to showcase our robotic solutions and demonstrate how they can enhance customer experience and operational efficiency.",
+      "pause_ms": 1000
+    },
+    {
+      "text": "Your expertise and guidance are very valuable to us, and we look forward to a productive discussion and demonstration.",
+      "pause_ms": 1000
+    }
+  ],
+  "closing": {
+    "text": "Once again, welcome to our facility. Please feel free to interact and explore. Thank you!",
+    "gesture": "wave_hand"
+  },
+  "actions": [
+    {
+      "type": "gesture",
+      "name": "welcome_wave",
+      "timing": "start"
+    },
+    {
+      "type": "gesture",
+      "name": "invite_hand",
+      "timing": "end"
+    }
+  ]
+}
